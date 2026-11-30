@@ -1,0 +1,823 @@
+# Copyright (C) 2026 Impact Connect
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Nonprofit Forms 0.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nonprofit-forms\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-08T19:58:40+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: nonprofit-forms\n"
+
+#. Plugin Name of the plugin
+#: nonprofit-forms.php
+#: includes/class-npfrm-form.php:37
+#: includes/class-npfrm-form.php:42
+msgid "Nonprofit Forms"
+msgstr ""
+
+#. Description of the plugin
+#: nonprofit-forms.php
+msgid "Lightweight, spam-free, extendable forms for Indian nonprofits. No trackers, no CAPTCHA services, DPDP-friendly by default."
+msgstr ""
+
+#. Author of the plugin
+#: nonprofit-forms.php
+msgid "Impact Connect"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:44
+msgid "Form name, for example Contact us"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:56
+#: includes/class-npfrm-admin.php:285
+#: includes/class-npfrm-admin.php:673
+#: includes/class-npfrm-admin.php:739
+#: includes/class-npfrm-form.php:38
+#: blocks/form/editor.js:82
+msgid "Form"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:57
+msgid "Shortcode"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:141
+#: includes/class-npfrm-admin.php:432
+#: includes/class-npfrm-admin.php:627
+msgid "Entries"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:142
+msgid "Analytics"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:143
+msgid "Settings"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:148
+#: includes/class-npfrm-privacy.php:85
+msgid "Form entries"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:224
+msgid "Nonprofit Forms settings"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:227
+msgid "Keeping data"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:230
+msgid "Delete entries after (days)"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:233
+msgid "Keep personal data only as long as you need it. Use 0 to keep entries until you delete them."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:237
+msgid "Spam protection"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:238
+msgid "Always on: a hidden field, a timer and a link limit. All of it runs on your own server. Nothing is sent to other companies."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:241
+msgid "Attempts allowed per visitor"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:244
+msgid "Every 10 minutes. A visitor who goes over is asked to wait."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:248
+msgid "Temporary email addresses"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:249
+msgid "Ask people to use a permanent address (blocks well-known throwaway email services)"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:252
+msgid "Blocked words or phrases"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:255
+msgid "One per line. A message containing any of them is quietly dropped. Be careful with common words."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:279
+msgid "Form analytics"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:280
+msgid "Last 30 days. These are plain totals kept on your own site. No cookies, no IP addresses and no outside tools. If a page cache serves your page, some views may not be counted."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:282
+#: includes/class-npfrm-form.php:43
+msgid "No forms yet."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:285
+msgid "Views"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:285
+msgid "Submitted"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:285
+msgid "Out of 100 visitors"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:329
+#: blocks/form/editor.js:104
+msgid "Fields"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:330
+msgid "Email and messages"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:331
+msgid "Privacy notice (DPDP)"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:332
+msgid "Who can use this form and read entries"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:333
+msgid "Open, close and limits"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:334
+msgid "Show this form"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:387
+msgid "Add field"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:388
+msgid "Add under-18 guardian consent"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:389
+msgid "Under-18 block: asks if the person is under 18 and then asks for a parent or guardian name, mobile and consent."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:390
+msgid "JavaScript is needed to edit fields."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:405
+msgid "Send submissions to"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:407
+msgid "One or more email addresses, separated by commas."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:410
+msgid "Also send to, depending on an answer"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:412
+msgid "One rule per line, like: Interest = Teaching => coordinator@example.org. The first part is the field label, then the answer, then who also gets the email."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:415
+#: blocks/form/editor.js:122
+msgid "Button text"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:419
+msgid "Thank-you message"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:423
+msgid "Reply to the visitor"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:425
+msgid "Send a thank-you email to the address they entered"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:426
+msgid "Email subject"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:427
+msgid "Email message"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:428
+msgid "Write {name} to use the first short-text answer, usually their name. It goes only to the address they typed, once per submission."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:433
+msgid "Save entries in WordPress as well as emailing them"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:448
+msgid "Show a plain-language privacy notice above the button"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:449
+msgid "It lists what the form collects (from your field labels), why, and how to withdraw consent. The wording shown is saved with each entry. This helps you prepare for India's DPDP Rules; it is not legal advice."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:450
+msgid "Why you collect this (one sentence)"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:452
+msgid "Email for withdrawing consent or deleting data"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:466
+msgid "Who can see and use the form"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:468
+msgid "Everyone"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:469
+msgid "Anyone signed in"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:470
+msgid "Only the roles ticked below"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:473
+msgid "Message for everyone else"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:476
+msgid "Roles that can read this form's entries"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:477
+msgid "Administrators always can. These roles see only this form, add notes and download a CSV. They cannot delete."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:492
+msgid "Opens"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:493
+msgid "Site time. Leave empty to open now."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:494
+msgid "Closes"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:496
+msgid "Close after this many entries"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:497
+msgid "0 means no limit. Needs \"Save entries\" turned on."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:498
+msgid "Message when closed"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:512
+msgid "Publish the form to get its shortcode."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:516
+msgid "Or add the \"Nonprofit Form\" block in the editor."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:612
+msgid "You are not allowed to see entries."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:640
+msgid "Filter by form"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:640
+#: includes/class-npfrm-form.php:41
+msgid "All forms"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:644
+#: includes/class-npfrm-admin.php:673
+#: includes/class-npfrm-admin.php:754
+msgid "Status"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:644
+msgid "Any status"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:648
+msgid "Search"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:648
+msgid "Search entries"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:648
+msgid "Filter"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:651
+msgid "Download CSV"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:653
+msgid "Print"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:662
+msgid "No entries found."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:673
+#: includes/class-npfrm-fields.php:69
+msgid "Date"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:673
+msgid "Summary"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:682
+msgid "Select entry"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:688
+msgid "Open"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:692
+msgid "Delete the selected entries for good?"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:692
+msgid "Delete selected"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:716
+msgid "New"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:717
+msgid "Contacted"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:718
+msgid "Done"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:733
+msgid "Entry not found."
+msgstr ""
+
+#: includes/class-npfrm-admin.php:737
+msgid "All entries"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:740
+msgid "Received"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:746
+msgid "Privacy notice shown"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:750
+msgid "Follow-up"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:758
+msgid "Private note (only your team sees this)"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:759
+msgid "Save"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:763
+msgid "Delete this entry for good?"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:763
+msgid "Delete this entry"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:766
+msgid "Delete every entry from this email address, in all forms?"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:766
+msgid "Erase everything from this person"
+msgstr ""
+
+#: includes/class-npfrm-admin.php:782
+#: includes/class-npfrm-admin.php:799
+#: includes/class-npfrm-admin.php:818
+#: includes/class-npfrm-admin.php:837
+#: includes/class-npfrm-admin.php:853
+msgid "You are not allowed to do that."
+msgstr ""
+
+#: includes/class-npfrm-fields.php:34
+msgid "Short text"
+msgstr ""
+
+#: includes/class-npfrm-fields.php:38
+#: includes/class-npfrm-form.php:104
+msgid "Email"
+msgstr ""
+
+#: includes/class-npfrm-fields.php:44
+msgid "Phone"
+msgstr ""
+
+#: includes/class-npfrm-fields.php:49
+msgid "Number"
+msgstr ""
+
+#: includes/class-npfrm-fields.php:54
+msgid "Indian mobile"
+msgstr ""
+
+#: includes/class-npfrm-fields.php:59
+msgid "PIN code"
+msgstr ""
+
+#: includes/class-npfrm-fields.php:64
+msgid "State / UT"
+msgstr ""
+
+#: includes/class-npfrm-fields.php:74
+msgid "Long text"
+msgstr ""
+
+#: includes/class-npfrm-fields.php:79
+msgid "Dropdown"
+msgstr ""
+
+#: includes/class-npfrm-fields.php:84
+msgid "Single choice"
+msgstr ""
+
+#: includes/class-npfrm-fields.php:89
+msgid "Multiple choice"
+msgstr ""
+
+#: includes/class-npfrm-fields.php:95
+msgid "Consent checkbox"
+msgstr ""
+
+#: includes/class-npfrm-fields.php:256
+msgid "(required)"
+msgstr ""
+
+#: includes/class-npfrm-fields.php:324
+msgid "Select…"
+msgstr ""
+
+#: includes/class-npfrm-fields.php:397
+msgid "This field is required."
+msgstr ""
+
+#: includes/class-npfrm-fields.php:400
+msgid "This answer is too long."
+msgstr ""
+
+#: includes/class-npfrm-fields.php:406
+msgid "Please choose a valid option."
+msgstr ""
+
+#: includes/class-npfrm-fields.php:423
+msgid "Enter a valid email address."
+msgstr ""
+
+#: includes/class-npfrm-fields.php:437
+msgid "Enter a valid phone number."
+msgstr ""
+
+#: includes/class-npfrm-fields.php:447
+msgid "Enter a number."
+msgstr ""
+
+#: includes/class-npfrm-fields.php:458
+msgid "Enter a valid date."
+msgstr ""
+
+#: includes/class-npfrm-fields.php:468
+msgid "Please tick the box to continue."
+msgstr ""
+
+#: includes/class-npfrm-fields.php:480
+msgid "Enter a 10-digit Indian mobile number."
+msgstr ""
+
+#: includes/class-npfrm-fields.php:490
+msgid "Enter a 6-digit PIN code."
+msgstr ""
+
+#: includes/class-npfrm-fields.php:522
+msgid "Please choose a valid state or UT."
+msgstr ""
+
+#: includes/class-npfrm-form.php:39
+msgid "Add new form"
+msgstr ""
+
+#: includes/class-npfrm-form.php:40
+msgid "Edit form"
+msgstr ""
+
+#: includes/class-npfrm-form.php:96
+msgid "Your name"
+msgstr ""
+
+#: includes/class-npfrm-form.php:112
+msgid "Message"
+msgstr ""
+
+#: includes/class-npfrm-form.php:120
+msgid "I agree that this organisation may use my details to reply to me."
+msgstr ""
+
+#: includes/class-npfrm-form.php:136
+msgid "Thank you. We have received your message."
+msgstr ""
+
+#: includes/class-npfrm-form.php:137
+msgid "Send"
+msgstr ""
+
+#: includes/class-npfrm-form.php:142
+msgid "This form is only for signed-in members."
+msgstr ""
+
+#: includes/class-npfrm-form.php:149
+msgid "This form is closed. Thank you for your interest."
+msgstr ""
+
+#: includes/class-npfrm-form.php:157
+msgid "Thank you for contacting us"
+msgstr ""
+
+#: includes/class-npfrm-form.php:158
+msgid ""
+"Hello {name},\n"
+"\n"
+"Thank you for writing to us. We have received your message and will get back to you soon."
+msgstr ""
+
+#. translators: %s: list of the details this form collects.
+#: includes/class-npfrm-form.php:224
+#, php-format
+msgid "What we collect: %s."
+msgstr ""
+
+#. translators: %s: why the details are collected.
+#: includes/class-npfrm-form.php:229
+#, php-format
+msgid "Why: %s"
+msgstr ""
+
+#: includes/class-npfrm-form.php:230
+msgid "to reply to you."
+msgstr ""
+
+#. translators: %s: contact email.
+#: includes/class-npfrm-form.php:235
+#, php-format
+msgid "To withdraw your consent, see or correct your details, or ask us to delete them, write to %s. It is as easy as giving consent."
+msgstr ""
+
+#. translators: 1: form title, 2: site name.
+#: includes/class-npfrm-mailer.php:32
+#, php-format
+msgid "[%2$s] New submission: %1$s"
+msgstr ""
+
+#: includes/class-npfrm-mailer.php:129
+msgid "there"
+msgstr ""
+
+#: includes/class-npfrm-privacy.php:35
+msgid "Forms on this site save what you type (for example name, email and message) and email it to the organisation. Nothing is sent to third-party services, and no cookies or trackers are added by the form. Spam is blocked on this server with a hidden field, a timer and a rate limit. Your IP address is not stored. Entries are deleted after the period set by the site owner."
+msgstr ""
+
+#: includes/class-npfrm-privacy.php:47
+#: includes/class-npfrm-privacy.php:61
+msgid "Nonprofit Forms entries"
+msgstr ""
+
+#: includes/class-npfrm-render.php:147
+msgid "Nonprofit Forms: this form was not found or is not published."
+msgstr ""
+
+#: includes/class-npfrm-render.php:190
+msgid "Please fix the highlighted fields and try again."
+msgstr ""
+
+#: includes/class-npfrm-spam.php:42
+msgid "Leave this field empty"
+msgstr ""
+
+#: includes/class-npfrm-submission.php:78
+msgid "Please use a permanent email address, not a temporary one."
+msgstr ""
+
+#: includes/class-npfrm-submission.php:108
+msgid "We could not send this just now. Please wait a few seconds and try again."
+msgstr ""
+
+#: includes/class-npfrm-submission.php:152
+#: assets/admin.js:191
+#: assets/admin.js:193
+msgid "Yes"
+msgstr ""
+
+#: includes/class-npfrm-submission.php:152
+#: assets/admin.js:193
+msgid "No"
+msgstr ""
+
+#: assets/admin.js:62
+msgid "Field type"
+msgstr ""
+
+#: assets/admin.js:75
+msgid "Label"
+msgstr ""
+
+#: assets/admin.js:89
+msgid "Required"
+msgstr ""
+
+#: assets/admin.js:93
+msgid "Move up"
+msgstr ""
+
+#: assets/admin.js:94
+msgid "Move down"
+msgstr ""
+
+#: assets/admin.js:95
+msgid "Remove field"
+msgstr ""
+
+#: assets/admin.js:114
+msgid "Choices, one per line"
+msgstr ""
+
+#: assets/admin.js:122
+msgid "Placeholder"
+msgstr ""
+
+#: assets/admin.js:122
+msgid "Placeholder (optional)"
+msgstr ""
+
+#: assets/admin.js:142
+msgid "Show only if"
+msgstr ""
+
+#: assets/admin.js:145
+msgid "Earlier field"
+msgstr ""
+
+#: assets/admin.js:153
+msgid "Condition"
+msgstr ""
+
+#: assets/admin.js:154
+msgid "is"
+msgstr ""
+
+#: assets/admin.js:154
+msgid "is not"
+msgstr ""
+
+#: assets/admin.js:161
+msgid "Answer"
+msgstr ""
+
+#: assets/admin.js:161
+msgid "Answer, exactly as shown"
+msgstr ""
+
+#: assets/admin.js:193
+msgid "Are you under 18?"
+msgstr ""
+
+#: assets/admin.js:194
+msgid "Parent or guardian name"
+msgstr ""
+
+#: assets/admin.js:195
+msgid "Parent or guardian mobile"
+msgstr ""
+
+#: assets/admin.js:196
+msgid "I am the parent or guardian and I agree to this person taking part."
+msgstr ""
+
+#: blocks/form/editor.js:48
+#: blocks/form/editor.js:150
+msgid "Choose a form"
+msgstr ""
+
+#: blocks/form/editor.js:68
+msgid "Field text is hard to read on the field background. Aim for a contrast ratio of at least 4.5:1."
+msgstr ""
+
+#: blocks/form/editor.js:71
+msgid "The field border is faint. Aim for at least 3:1 so people can see where to type."
+msgstr ""
+
+#: blocks/form/editor.js:74
+msgid "Button text is hard to read on the button colour. Aim for at least 4.5:1."
+msgstr ""
+
+#: blocks/form/editor.js:84
+#: blocks/form/editor.js:148
+msgid "Nonprofit Form"
+msgstr ""
+
+#: blocks/form/editor.js:93
+msgid "Form colours"
+msgstr ""
+
+#: blocks/form/editor.js:96
+msgid "Labels"
+msgstr ""
+
+#: blocks/form/editor.js:97
+msgid "Field background"
+msgstr ""
+
+#: blocks/form/editor.js:98
+msgid "Field text"
+msgstr ""
+
+#: blocks/form/editor.js:99
+msgid "Field border"
+msgstr ""
+
+#: blocks/form/editor.js:106
+msgid "Corner roundness (px)"
+msgstr ""
+
+#: blocks/form/editor.js:118
+msgid "Submit button"
+msgstr ""
+
+#: blocks/form/editor.js:121
+msgid "Button colour"
+msgstr ""
+
+#: blocks/form/editor.js:125
+msgid "Button style"
+msgstr ""
+
+#: blocks/form/editor.js:126
+msgid "Filled"
+msgstr ""
+
+#: blocks/form/editor.js:126
+msgid "Outline"
+msgstr ""
+
+#: blocks/form/editor.js:139
+msgid "Contrast check"
+msgstr ""
+
+#: blocks/form/block.json
+msgctxt "block title"
+msgid "Nonprofit Form"
+msgstr ""
+
+#: blocks/form/block.json
+msgctxt "block description"
+msgid "Show one of your Nonprofit Forms and style it."
+msgstr ""

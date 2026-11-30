@@ -1,0 +1,73 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "nonprofit-forms/form",
+	"title": "Nonprofit Form",
+	"category": "widgets",
+	"icon": "feedback",
+	"description": "Show one of your Nonprofit Forms and style it.",
+	"textdomain": "nonprofit-forms",
+	"attributes": {
+		"formId": {
+			"type": "integer",
+			"default": 0
+		},
+		"labelColor": {
+			"type": "string"
+		},
+		"fieldBackground": {
+			"type": "string"
+		},
+		"fieldText": {
+			"type": "string"
+		},
+		"fieldBorder": {
+			"type": "string"
+		},
+		"fieldRadius": {
+			"type": "integer",
+			"default": 4
+		},
+		"buttonBackground": {
+			"type": "string"
+		},
+		"buttonText": {
+			"type": "string"
+		},
+		"buttonStyle": {
+			"type": "string",
+			"enum": [
+				"fill",
+				"outline"
+			],
+			"default": "fill"
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide"
+		],
+		"color": {
+			"background": true,
+			"text": true,
+			"link": false
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true
+		},
+		"spacing": {
+			"padding": true,
+			"margin": true
+		},
+		"__experimentalBorder": {
+			"color": true,
+			"radius": true,
+			"width": true,
+			"style": true
+		}
+	},
+	"editorScript": "file:./editor.js",
+	"editorStyle": "nonprofit-forms"
+}

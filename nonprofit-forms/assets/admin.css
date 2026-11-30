@@ -1,0 +1,7 @@
+#npfrm-builder .npfrm-row { border: 1px solid #c3c4c7; background: #fff; padding: 12px; margin-bottom: 10px; border-radius: 3px; }
+#npfrm-builder .npfrm-row-head { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+#npfrm-builder .npfrm-row-head input[type="text"] { flex: 1 1 200px; }
+#npfrm-builder .npfrm-row-extra { margin-top: 8px; display: grid; gap: 8px; }
+#npfrm-builder .npfrm-row-extra textarea { width: 100%; }
+#npfrm-builder .npfrm-row-tools { margin-left: auto; display: flex; gap: 4px; }
+#npfrm-builder .npfrm-cond, #npfrm-builder .npfrm-row .npfrm-cond { margin-top: 8px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
