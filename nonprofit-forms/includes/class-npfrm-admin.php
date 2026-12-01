@@ -388,6 +388,11 @@ class NPFRM_Admin {
 		<div id="npfrm-builder" aria-live="polite"></div>
 		<p><button type="button" class="button" id="npfrm-add-field"><?php esc_html_e( 'Add field', 'nonprofit-forms' ); ?></button>
 		<button type="button" class="button" id="npfrm-add-guardian"><?php esc_html_e( 'Add under-18 guardian consent', 'nonprofit-forms' ); ?></button></p>
+		<p class="npfrm-templates"><?php esc_html_e( 'Start from a template:', 'nonprofit-forms' ); ?>
+		<button type="button" class="button" data-npfrm-template="enquiry"><?php esc_html_e( 'Enquiry', 'nonprofit-forms' ); ?></button>
+		<button type="button" class="button" data-npfrm-template="volunteer"><?php esc_html_e( 'Volunteer signup', 'nonprofit-forms' ); ?></button>
+		<button type="button" class="button" data-npfrm-template="beneficiary"><?php esc_html_e( 'Beneficiary registration', 'nonprofit-forms' ); ?></button></p>
+		<p class="description"><?php esc_html_e( 'A template replaces the fields below with a ready set you can edit. It does not change your email or privacy settings.', 'nonprofit-forms' ); ?></p>
 		<p class="description"><?php esc_html_e( 'Under-18 block: asks if the person is under 18 and then asks for a parent or guardian name, mobile and consent.', 'nonprofit-forms' ); ?></p>
 		<noscript><p><?php esc_html_e( 'JavaScript is needed to edit fields.', 'nonprofit-forms' ); ?></p></noscript>
 		<?php
