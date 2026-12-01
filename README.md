@@ -21,6 +21,7 @@ Made for Indian nonprofits. Free for everyone.
 - **No spam, no CAPTCHA.** Spam checks run on your own server. Nothing loads from Google or Cloudflare.
 - **No trackers.** No cookies. No IP address stored.
 - **Works on any phone.** The form also works with JavaScript turned off.
+- **Start in one click.** Ready templates for enquiry, volunteer and beneficiary forms.
 - **Entries you can use.** See them in WordPress and download a CSV that opens correctly in Excel, Hindi and other Indian scripts included.
 - **India address picker.** State, district, town and PIN code in one clear set of fields.
 - **Easy to style.** Pick colours and shapes in the block editor. A contrast check warns you when text is hard to read.

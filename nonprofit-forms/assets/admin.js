@@ -183,6 +183,63 @@
 		sync();
 	}
 
+	// Ready form templates. Each replaces the field list with a set the admin can then edit.
+	var templates = {
+		enquiry: [
+			{ type: 'text', label: __( 'Your name', 'nonprofit-forms' ), required: true },
+			{ type: 'email', label: __( 'Email', 'nonprofit-forms' ), required: true },
+			{ type: 'mobile_in', label: __( 'Mobile number', 'nonprofit-forms' ), required: false },
+			{ type: 'select', label: __( 'How did you hear about us?', 'nonprofit-forms' ), required: false, options: __( 'A friend', 'nonprofit-forms' ) + '\n' + __( 'Social media', 'nonprofit-forms' ) + '\n' + __( 'Newspaper', 'nonprofit-forms' ) + '\n' + __( 'Event', 'nonprofit-forms' ) + '\n' + __( 'Other', 'nonprofit-forms' ) },
+			{ type: 'textarea', label: __( 'Your message', 'nonprofit-forms' ), required: true },
+			{ type: 'consent', label: __( 'I agree that this organisation may use my details to reply to me.', 'nonprofit-forms' ), required: true }
+		],
+		volunteer: [
+			{ type: 'text', label: __( 'Your name', 'nonprofit-forms' ), required: true },
+			{ type: 'email', label: __( 'Email', 'nonprofit-forms' ), required: true },
+			{ type: 'mobile_in', label: __( 'Mobile number', 'nonprofit-forms' ), required: true },
+			{ type: 'address_in', label: __( 'Where do you live?', 'nonprofit-forms' ), required: false },
+			{ type: 'checkboxes', label: __( 'I can help with', 'nonprofit-forms' ), required: false, options: __( 'Teaching', 'nonprofit-forms' ) + '\n' + __( 'Events', 'nonprofit-forms' ) + '\n' + __( 'Fundraising', 'nonprofit-forms' ) + '\n' + __( 'Social media', 'nonprofit-forms' ) + '\n' + __( 'Field work', 'nonprofit-forms' ) },
+			{ type: 'checkboxes', label: __( 'Days you are usually free', 'nonprofit-forms' ), required: false, options: __( 'Weekdays', 'nonprofit-forms' ) + '\n' + __( 'Weekends', 'nonprofit-forms' ) },
+			{ type: 'date', label: __( 'When can you start?', 'nonprofit-forms' ), required: false },
+			{ type: 'textarea', label: __( 'Anything we should know?', 'nonprofit-forms' ), required: false },
+			{ type: 'consent', label: __( 'I agree that this organisation may use my details to contact me about volunteering.', 'nonprofit-forms' ), required: true }
+		],
+		beneficiary: [
+			{ type: 'text', label: __( 'Full name', 'nonprofit-forms' ), required: true },
+			{ type: 'date', label: __( 'Date of birth', 'nonprofit-forms' ), required: false },
+			{ type: 'mobile_in', label: __( 'Mobile number', 'nonprofit-forms' ), required: true },
+			{ type: 'address_in', label: __( 'Address', 'nonprofit-forms' ), required: true },
+			{ type: 'checkboxes', label: __( 'Support needed', 'nonprofit-forms' ), required: false, options: __( 'Education', 'nonprofit-forms' ) + '\n' + __( 'Health', 'nonprofit-forms' ) + '\n' + __( 'Food', 'nonprofit-forms' ) + '\n' + __( 'Livelihood', 'nonprofit-forms' ) + '\n' + __( 'Documents', 'nonprofit-forms' ) },
+			{ type: 'textarea', label: __( 'Tell us about the situation', 'nonprofit-forms' ), required: false },
+			{ type: 'consent', label: __( 'I agree that this organisation may use my details to process this request.', 'nonprofit-forms' ), required: true }
+		]
+	};
+
+	Array.prototype.forEach.call( document.querySelectorAll( '[data-npfrm-template]' ), function ( btn ) {
+		btn.addEventListener( 'click', function () {
+			var set = templates[ btn.getAttribute( 'data-npfrm-template' ) ];
+			if ( ! set ) {
+				return;
+			}
+			if ( fields.length && ! window.confirm( __( 'Replace the current fields with this template?', 'nonprofit-forms' ) ) ) {
+				return;
+			}
+			fields = set.map( function ( f ) {
+				return {
+					id: uid(),
+					type: f.type,
+					label: f.label,
+					required: !! f.required,
+					placeholder: f.placeholder || '',
+					options: f.options || '',
+					show_if: {}
+				};
+			} );
+			sync();
+			render();
+		} );
+	} );
+
 	var guardianBtn = document.getElementById( 'npfrm-add-guardian' );
 	if ( guardianBtn ) {
 		guardianBtn.addEventListener( 'click', function () {
