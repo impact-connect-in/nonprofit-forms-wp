@@ -12,7 +12,7 @@
 
 ## What it is
 
-A small WordPress plugin for enquiry, volunteer and beneficiary forms. It keeps spam out without Google or any outside service, and it does not track your visitors.
+A free WordPress plugin for enquiry, volunteer and beneficiary forms. It keeps spam out without Google or any outside service, and it does not track your visitors.
 
 Made for Indian nonprofits. Free for everyone.
 
